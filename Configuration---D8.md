@@ -1,2 +1,59 @@
 Gesso includes several theme-specific settings for managing classes output by
 Drupal, which you can change at admin/appearance/settings/gesso.
+
+
+## Pattern Lab installation
+
+The included Grunt tasks look for an instance of the Drupal standard edition of
+Pattern Lab and the Gesso Twig starter kit in a subdirectory of the theme called
+'pattern-lab'.  The Grunt build task will skip building Pattern Lab if this
+directory is not found.
+
+To install Pattern Lab, run the following Composer command in
+the theme directory.
+
+```
+$ composer create-project pattern-lab/edition-drupal-standard pattern-lab
+```
+When prompted, select /forumone/starterkit-twig-drupal-gesso as the starterkit.
+
+If prompted, select 'r' to overwrite existing /source/ files.
+
+
+## Compiling Sass
+
+[LibSass](http://sass-lang.com/libsass) is required to compile the Sass into
+CSS. Gesso includes Grunt tasks to compile the CSS/Pattern Lab files and to
+watch them for changes.  To use these tasks, run the following NPM command in
+the theme folder (you may need to include the --no-bin-links flag at the end of
+the command if on PC).
+```
+npm install
+```
+To run the Grunt build task, run
+```
+grunt
+```
+
+## Build Artifacts
+
+By default, the compiled Pattern Lab and Sass files (e.g., /pattern-lab/public/
+and /css/) are ignored by Git as these files should be build during deployment.  
+To change this, edit the included .gitignore file.
+
+
+## Sass/Grunt dependencies
+
+* [Breakpoint](http://breakpoint-sass.com): Easy to write media queries.
+
+* [Sass](http://sass-lang.com): CSS on steroids. Adds nested rules, variables,
+mixins, selector inheritance, and more.
+
+* [Sass Globbing](https://github.com/DennisBecker/grunt-sass-globbing): Adds glob-
+based imports to Sass.
+
+* [Singularity](http://singularity.gs): Grid-based layout system.
+
+* [SVG2PNG](https://github.com/dbushell/grunt-svg2png): Creates PNG fallbacks for SVG files
+
+* [Autoprefixer](https://github.com/postcss/autoprefixer): Adds necessary browser CSS property prefixes during Sass compilation.
