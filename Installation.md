@@ -1,5 +1,3 @@
-## Installation
-
 1.  Place the Gesso theme in your site’s theme directory.
     (e.g., sites/all/themes/gesso) Read documentation on
     [installing themes](https://drupal.org/getting-started/install-contrib/themes)
@@ -21,4 +19,3 @@
 3.  Edit the .info file and update the theme name and description. You can also
     change the screenshot image (images/screenshot.png) shown on the Appearance
     admin page.
-
