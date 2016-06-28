@@ -8,7 +8,7 @@ This encourages a component-based approach to theming through the creation of
 discrete, reusable UI elements.
 
 For a full description of this theme, view the
-[Gesso project page](https://drupal.org/project/gesso/). To submit bug reports
+[Gesso Drupal project page](https://drupal.org/project/gesso/). To submit bug reports
 or feature requests, visit the
 [Gesso issue queue](https://drupal.org/project/issues/gesso/).
 
