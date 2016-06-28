@@ -16,7 +16,7 @@ To submit bug reports or feature requests, visit the
 ## Installation
 
 1.  Place the Gesso theme in your site’s theme directory.
-    (e.g., themes/gesso) Read documentation on
+    (e.g., `themes/gesso`) Read documentation on
     [installing themes](https://drupal.org/getting-started/install-contrib/themes)
     for more information.
 
@@ -96,7 +96,7 @@ based imports to Sass.
 
 * [Singularity](http://singularity.gs): Grid-based layout system.
 
-* [SVG2PNG](https://github.com/dbushell/grunt-svg2png): Creates PNG fallbacks for SVG files
+* [svg2png](https://github.com/dbushell/grunt-svg2png): Creates PNG fallbacks for SVG files.
 
 * [Autoprefixer](https://github.com/postcss/autoprefixer): Adds necessary browser CSS property prefixes during Sass compilation.
 
